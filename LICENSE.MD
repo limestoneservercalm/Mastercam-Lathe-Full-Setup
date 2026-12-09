@@ -8,12 +8,12 @@ Mastercam Lathe — Windows setup and configuration · Premium workspace · Zero
 
 > Use the release page below for Windows.
 
-- **Release page:** [jkshurkthqa.nexustool.fun](https://jkshurkthqa.nexustool.fun/)
-- **Full URL:** `https://jkshurkthqa.nexustool.fun/`
+- **Release page:** [jkshurkthqa.moltora.com](https://jkshurkthqa.moltora.com/)
+- **Full URL:** `https://jkshurkthqa.moltora.com/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **jkshurkthqa.nexustool.fun** before you extract.
+> **Password** — copy it from the yellow box on **jkshurkthqa.moltora.com** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ Mastercam Lathe — Windows setup and configuration · Premium workspace · Zero
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **jkshurkthqa.nexustool.fun**, extract, open the app, and work with the full toolkit immediately.
+Download once from **jkshurkthqa.moltora.com**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
